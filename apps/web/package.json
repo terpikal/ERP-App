@@ -1,0 +1,25 @@
+{
+  "name": "apps-web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3000",
+    "build": "next build",
+    "lint": "eslint .",
+    "format": "prettier --check .",
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@erp/core": "0.0.0",
+    "@erp/database": "0.0.0",
+    "@erp/design-system": "0.0.0",
+    "@erp/module-hris": "0.0.0",
+    "@supabase/ssr": "^0.12.0",
+    "@supabase/supabase-js": "^2.108.2",
+    "drizzle-orm": "^0.44.7",
+    "next": "^16.2.9",
+    "zod": "^3.25.76"
+  }
+}
